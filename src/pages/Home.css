@@ -1,0 +1,131 @@
+.home-hero {
+  margin-bottom: 56px;
+}
+
+/* ── STATS ── */
+.home-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 52px;
+}
+@media (max-width: 600px) { .home-stats { grid-template-columns: repeat(2, 1fr); } }
+
+.stat-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  transition: border-color .2s;
+}
+.stat-box:hover { border-color: var(--accent); }
+
+.stat-n {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+}
+.stat-label {
+  font-size: 11px;
+  color: var(--muted);
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+/* ── BUG OVERVIEW ── */
+.bug-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.bug-overview-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto auto;
+  gap: 4px 10px;
+  align-items: center;
+  transition: border-color .2s, transform .2s;
+}
+.bug-overview-card:hover { border-color: var(--border2); transform: translateY(-2px); }
+
+.boc-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent2);
+  grid-row: 1;
+}
+.boc-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  grid-row: 1;
+}
+.boc-comp {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: var(--muted);
+  grid-column: 2;
+  grid-row: 2;
+}
+.boc-tag {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  color: var(--accent4);
+  background: rgba(126,184,255,.1);
+  border: 1px solid rgba(126,184,255,.2);
+  border-radius: 4px;
+  padding: 2px 7px;
+  grid-column: 1;
+  grid-row: 2;
+  white-space: nowrap;
+  width: fit-content;
+}
+
+/* ── NAV CARDS ── */
+.home-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.home-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform .2s, border-color .2s, box-shadow .2s;
+}
+.home-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0,0,0,.3);
+}
+
+.home-card--red:hover   { border-color: rgba(255,107,107,.5); }
+.home-card--green:hover { border-color: rgba(79,255,176,.4); }
+.home-card--blue:hover  { border-color: rgba(126,184,255,.4); }
+.home-card--yellow:hover{ border-color: rgba(255,179,71,.4); }
+
+.hc-icon  { font-size: 28px; margin-bottom: 4px; }
+.hc-title { font-size: 15px; font-weight: 700; color: var(--text); }
+.hc-desc  { font-size: 13px; color: var(--text2); line-height: 1.6; flex: 1; }
+.hc-cta   { font-size: 12px; font-weight: 600; color: var(--accent); margin-top: 8px; }
